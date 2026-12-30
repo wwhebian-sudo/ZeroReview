@@ -1,0 +1,21 @@
+{
+  "name": "zeroreview",
+  "displayName": "ZeroReview",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "license": "MIT",
+  "entry": "/usr/share/APPLaunch/applications/zeroreview.desktop",
+  "icon": "assets/zeroreview.png",
+  "store": {
+    "title": "ZeroReview",
+    "summary": "Track CardputerZero AppStore (cardputer.cc) PR reviews, CI checks, and Global/CN mirror sync.",
+    "categories": ["System Tools", "Developer Tools"],
+    "share_code": "ZREV",
+    "screenshots": [
+      "screenshots/01_queue.png",
+      "screenshots/02_detail.png",
+      "screenshots/03_sync.png",
+      "screenshots/04_settings.png"
+    ]
+  }
+}
