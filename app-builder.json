@@ -9,7 +9,7 @@
   "store": {
     "title": "ZeroReview",
     "summary": "Track CardputerZero AppStore (cardputer.cc) PR reviews, CI checks, and Global/CN mirror sync.",
-    "categories": ["System Tools", "Developer Tools"],
+    "categories": ["System Tools", "Development"],
     "share_code": "ZREV",
     "screenshots": [
       "screenshots/01_queue.png",
